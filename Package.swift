@@ -1,11 +1,11 @@
-// swift-tools-version: 5.7
+// swift-tools-version: 6.4
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
 
-let version = "1.3.2"
-let checksum = "68f883430384637e05319a0ec72e5b5b7d259ebf0e08b0ec7c65fe3569d90e1c"
-let modelVersion = "1.3.2"
+let version = "1.4.0"
+let checksum = "873391816e81499603a4385655625e176b431e43def0fc414857be989f13ae26"
+let modelVersion = "1.4.0"
 
 let package = Package(
     name: "AdisonOfferwallGlobalCore",
