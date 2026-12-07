@@ -3,9 +3,9 @@
 
 import PackageDescription
 
-let version = "1.4.2"
-let checksum = "4c426c84f56c41a46d67f455aaaee0b7c4588d84d50dc52be65e4fb5f5ffd6c7"
-let modelVersion = "1.4.2"
+let version = "1.4.4"
+let checksum = "29274cc3571f6a81d02cdb0fca49c68c423ac71226d2c1f55e4cc008d2e0e730"
+let modelVersion = "1.4.4"
 
 let package = Package(
     name: "AdisonOfferwallGlobalCore",
